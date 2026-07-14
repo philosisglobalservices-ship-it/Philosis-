@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-swift-green: #6366f1;
+  --color-deep-indigo: #ffffff;
+  --color-brand-primary: #818cf8;
+  --color-brand-on-primary: #ffffff;
+  --color-surface-card: rgba(255, 255, 255, 0.08);
+  --color-surface-bg: #0a0c10;
+  --color-surface-container: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface-bg);
+  color: #ffffff;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.numeric-xl {
+  font-family: var(--font-display);
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Global Frosted Glass Overrides */
+
+/* Any bg-white card is transformed into ultra-premium frosted glass */
+.bg-white, [class*="bg-white"] {
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Absolute or fixed modal components have deeper, high-contrast obsidian glass background */
+.fixed .bg-white, .absolute .bg-white {
+  background-color: rgba(10, 12, 16, 0.9) !important;
+  backdrop-filter: blur(32px) !important;
+  -webkit-backdrop-filter: blur(32px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Deep indigo containers are styled as frosted layout sidebars */
+.bg-deep-indigo {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(30px) !important;
+  -webkit-backdrop-filter: blur(30px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+}
+
+/* Secondary slate colors adjusted to high-contrast opaque white */
+.text-slate-400, .text-slate-500, .text-white\/80, .text-white\/75 {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+.text-slate-600, .text-slate-700, .text-slate-800, .text-deep-indigo {
+  color: #ffffff !important;
+}
+
+/* Slate backgrounds modified to glass panels */
+.bg-slate-50, .bg-slate-100, .bg-slate-50\/50, .bg-slate-50\/30, .bg-slate-50\/70, .bg-slate-100\/50 {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+/* Interactive hover transitions with rich glass feedback */
+.hover\:bg-slate-50:hover, .hover\:bg-slate-100:hover, .hover\:bg-slate-50\/40:hover, .hover\:bg-slate-50\/50:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Border styles updated for subtle light refraction limits */
+.border, .border-slate-100, .border-slate-200, .border-slate-50, .border-slate-200\/60, .border-slate-100\/50 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Inputs, textareas, and select components styled elegantly */
+input, select, textarea {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  outline: none !important;
+}
+input:focus, select:focus, textarea:focus {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(99, 102, 241, 0.7) !important; /* Elegant indigo focus */
+  box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.4) !important;
+}
+
+/* Dropdown selections for compatibility */
+select option {
+  background-color: #0c0f16 !important;
+  color: #ffffff !important;
+}
+
+/* SwiftPay primary buttons retain bold high-contrast indigo action triggers */
+.bg-swift-green, [class*="bg-swift-green"] {
+  background-color: #6366f1 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+.bg-swift-green:hover, [class*="bg-swift-green"]:hover {
+  background-color: #4f46e5 !important;
+  box-shadow: 0 4px 25px rgba(99, 102, 241, 0.45) !important;
+}
+
+/* Cohesive color badges */
+.text-swift-green {
+  color: #a5b4fc !important;
+}
+
+/* Status badges with modern cyan/teal colors */
+.bg-emerald-100, .bg-emerald-50, .bg-green-50, .bg-blue-50, .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.12) !important;
+  color: #c7d2fe !important;
+}
+.text-emerald-600, .text-green-700, .text-emerald-700, .text-indigo-700, .text-blue-700 {
+  color: #818cf8 !important;
+}
+
+/* Success labels */
+.bg-emerald-100 {
+  background-color: rgba(45, 212, 191, 0.15) !important;
+  color: #2dd4bf !important;
+}
+.text-emerald-800 {
+  color: #2dd4bf !important;
+}
+
+/* Daily limits tracking containers */
+.bg-slate-100, .bg-slate-700 {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Table layout enhancements */
+table {
+  border-collapse: collapse !important;
+}
+thead tr {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+th {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Glass scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Custom fade transition animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}

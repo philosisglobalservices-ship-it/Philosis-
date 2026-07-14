@@ -1,0 +1,6 @@
+{
+  "name": "SwiftPay",
+  "description": "Secure, high-velocity cross-border payments with real-time currency conversion and smart AI-powered financial advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
